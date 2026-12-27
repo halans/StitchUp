@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>StitchUp — Overlapping photos in. One panorama out.</title>
-  <meta name="description" content="StitchUp turns overlapping photos into a full-resolution panorama, in any order, on your device. Auto crop, horizon levelling, non-destructive edits and six export formats. Free for iPhone, iPad and Mac.">
+  <meta name="description" content="StitchUp for Mac turns overlapping photos into a full-resolution panorama. Drag them in, in any order: auto crop, horizon levelling, non-destructive edits and six export formats. Free, also on iPhone and iPad.">
   <meta name="theme-color" content="#15142e">
   <link rel="canonical" href="https://halans.github.io/StitchUp/">
   <meta name="robots" content="index, follow">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="StitchUp">
   <meta property="og:url" content="https://halans.github.io/StitchUp/">
   <meta property="og:title" content="StitchUp — Overlapping photos in. One panorama out.">
-  <meta property="og:description" content="Stitch overlapping photos into a full-resolution panorama, in any order, on your device. Free for iPhone, iPad and Mac.">
+  <meta property="og:description" content="Drag overlapping photos onto StitchUp for Mac and get one full-resolution panorama. Free, private, also on iPhone and iPad.">
   <meta property="og:locale" content="en_AU">
   <meta property="og:image" content="https://halans.github.io/StitchUp/assets/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -21,7 +21,7 @@
   <meta property="og:image:alt" content="The StitchUp icon, a snowy mountain across three coloured bands, above the tagline Overlapping photos in. One panorama out. and a stitched mountain-lake panorama.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="StitchUp — Overlapping photos in. One panorama out.">
-  <meta name="twitter:description" content="A free, private panorama stitcher for iPhone, iPad and Mac.">
+  <meta name="twitter:description" content="A free, private panorama stitcher for Mac, also on iPhone and iPad.">
   <meta name="twitter:image" content="https://halans.github.io/StitchUp/assets/og-image.png">
   <meta name="twitter:image:alt" content="The StitchUp icon beside the tagline Overlapping photos in. One panorama out.">
   <script type="application/ld+json">
@@ -31,14 +31,14 @@
   "name": "StitchUp",
   "alternateName": "StitchUp: Panorama Stitcher",
   "description": "StitchUp turns a set of overlapping photos into a single full-resolution panorama, on the device. It aligns photos in any order from their content, blends the seams, crops away empty edges and exports JPEG, PNG, TIFF, JPEG 2000, GIF or BMP.",
-  "operatingSystem": "iOS 27.2, iPadOS 27.2, macOS 27.2 or later",
+  "operatingSystem": "macOS 27.2 or later; also iOS and iPadOS 27.2 or later",
   "applicationCategory": "PhotographyApplication",
   "url": "https://halans.github.io/StitchUp/",
   "image": "https://halans.github.io/StitchUp/assets/og-image.png",
   "screenshot": [
-    "https://halans.github.io/StitchUp/assets/screens/result.jpg",
-    "https://halans.github.io/StitchUp/assets/screens/ipad-adjust.jpg",
-    "https://halans.github.io/StitchUp/assets/screens/duo-open.jpg"
+    "https://halans.github.io/StitchUp/assets/screens/mac-adjust.jpg",
+    "https://halans.github.io/StitchUp/assets/screens/mac-crop.jpg",
+    "https://halans.github.io/StitchUp/assets/screens/mac-export.jpg"
   ],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "JJ Halans" }
@@ -56,7 +56,7 @@
       <ul>
         <li class="optional"><a href="#how">How it works</a></li>
         <li class="optional"><a href="#features">Features</a></li>
-        <li class="optional"><a href="#duo">iPhone Duo</a></li>
+        <li class="optional"><a href="#shortcuts">Shortcuts</a></li>
         <li><a href="support.html">Support</a></li>
         <li><a href="privacy.html">Privacy</a></li>
       </ul>
@@ -67,11 +67,11 @@
     <section class="hero">
       <div class="wrap center">
         <img class="app-icon" src="assets/icon.png" alt="StitchUp app icon" width="96" height="96">
-        <p class="eyebrow">Free panorama stitcher for iPhone, iPad and Mac</p>
+        <p class="eyebrow">Free panorama stitcher for Mac</p>
         <h1>Overlapping photos in.<br><span class="highlight">One panorama out.</span></h1>
-        <p class="lead">Add your photos in any order. StitchUp works out how they fit, blends the seams, crops away the empty edges and exports a full-resolution file — all on your device.</p>
+        <p class="lead">Drag your photos onto StitchUp, in any order. It works out how they fit, blends the seams, crops away the empty edges and saves a full-resolution file — all on your Mac.</p>
         <div class="cta">
-          <span class="badge" role="note">Coming soon<small>Free on the App Store</small></span>
+          <span class="badge" role="note">Coming soon<small>Free on the Mac App Store</small></span>
           <a href="#how">See how it works →</a>
         </div>
         <ul class="facts" aria-label="At a glance">
@@ -79,9 +79,17 @@
           <li>No ads or in-app purchases</li>
           <li>Works offline</li>
           <li>No data collected</li>
-          <li>Made for iPhone Duo</li>
+          <li>Also on iPhone and iPad</li>
         </ul>
 
+        <div class="mac-window hero-window"><img src="assets/screens/mac-adjust.jpg" width="1600" height="1000" alt="StitchUp on Mac: a stitched mountain-lake panorama in the window, with the Adjust inspector open on the right showing Exposure, Saturation and Temperature changed."></div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="wrap center">
+        <p class="eyebrow">Photos in, panorama out</p>
+        <h2>Five photos. <span class="highlight">One stitch.</span></h2>
         <figure class="stitch-demo">
           <ul class="frames" aria-label="Five overlapping photos of a mountain lake">
             <li><img src="assets/frames/frame-3.jpg" width="396" height="480" alt=""></li>
@@ -91,7 +99,7 @@
             <li><img src="assets/frames/frame-4.jpg" width="396" height="480" alt=""></li>
           </ul>
           <span class="arrow" aria-hidden="true">↓</span>
-          <div class="panorama"><img src="assets/panorama.jpg" width="2699" height="750" alt="The five photos stitched into one wide panorama of snowy peaks above a forest and their reflection in a still lake."></div>
+          <div class="panorama"><img src="assets/panorama.jpg" width="2699" height="750" loading="lazy" alt="The five photos stitched into one wide panorama of snowy peaks above a forest and their reflection in a still lake."></div>
           <figcaption><p>Five photos, shuffled, stitched by StitchUp into a 12.8-megapixel panorama.</p></figcaption>
         </figure>
       </div>
@@ -104,39 +112,37 @@
         <div class="grid-3" style="margin-top:32px">
           <div class="card">
             <span class="step-number">1</span>
-            <h3>Add your photos</h3>
-            <p>Choose them from Photos or Files, or drag them in on iPad and Mac. Order doesn't matter: StitchUp matches photos by what's in them, never by file name or time.</p>
+            <h3>Drag in your photos</h3>
+            <p>Drop them on the window, press <kbd>⌘O</kbd>, or send them from Finder or PhotoSift. Order doesn't matter: StitchUp matches photos by what's in them, never by file name or time.</p>
           </div>
           <div class="card">
             <span class="step-number">2</span>
             <h3>Stitch</h3>
-            <p>StitchUp aligns every frame, matches brightness between them, blends the seams and crops to the largest rectangle with no empty edges.</p>
+            <p>Press <kbd>⌘↩</kbd>. StitchUp aligns every frame, matches brightness between them, blends the seams and crops to the largest rectangle with no empty edges.</p>
           </div>
           <div class="card">
             <span class="step-number">3</span>
-            <h3>Fine-tune and export</h3>
-            <p>Level the horizon, adjust the crop and colour, then share a JPEG in one tap or export full size in the format you need.</p>
+            <h3>Fine-tune and save</h3>
+            <p>Level the horizon, adjust the crop and colour, then press <kbd>⌘S</kbd> to save a JPEG, or choose any format in Export Options.</p>
           </div>
         </div>
       </div>
     </section>
 
     <section id="level">
-      <div class="wrap split">
-        <div>
-          <p class="eyebrow">Crop and straighten</p>
-          <h2>Tilted horizon? <span class="highlight">Level it.</span></h2>
-          <p class="lead">Handheld sweeps often lean. StitchUp spots a tilted horizon and offers to straighten it, then crops away the empty corners.</p>
-          <ul class="checks">
+      <div class="wrap">
+        <p class="eyebrow">Crop and straighten</p>
+        <h2>Tilted horizon? <span class="highlight">Level it.</span></h2>
+        <p class="lead">Handheld sweeps often lean. StitchUp spots a tilted horizon and offers to straighten it, then crops away the empty corners.</p>
+        <div class="split" style="margin-top:32px;align-items:start">
+          <div class="mac-window"><img src="assets/screens/mac-crop.jpg" width="1600" height="1000" loading="lazy" alt="The crop editor on Mac: the panorama with a crop rectangle and corner handles, beside the Straighten slider, Level Horizon, edge controls and Auto Crop."></div>
+          <ul class="checks" style="margin-top:0">
             <li>Automatic maximum-area crop, with no empty pixels.</li>
-            <li>Straighten by tenths of a degree, with a haptic tick as you pass level.</li>
+            <li>Straighten by tenths of a degree, or level the detected horizon in one click.</li>
             <li>Drag the corners, or set each edge precisely.</li>
             <li>Show the full coverage at any time, empty areas included.</li>
+            <li>Press <kbd>↩</kbd> when you're done.</li>
           </ul>
-        </div>
-        <div class="screens" style="grid-template-columns:1fr 1fr;margin-top:0">
-          <div class="shot phone"><img src="assets/screens/level.jpg" width="690" height="1499" loading="lazy" alt="The stitched panorama with a banner: The horizon looks tilted by 2.0°, and a Straighten button."></div>
-          <div class="shot phone"><img src="assets/screens/crop.jpg" width="690" height="1499" loading="lazy" alt="The crop editor: the panorama with a crop rectangle and corner handles, a Straighten slider at 2.0°, and Auto Crop and Reset buttons."></div>
         </div>
       </div>
     </section>
@@ -160,7 +166,7 @@
           </div>
           <div class="card feature">
             <h3><span class="icon" aria-hidden="true">☼</span>Non-destructive edits</h3>
-            <p>Exposure, brightness, contrast, highlights, shadows, saturation, temperature and tint, with undo, redo and before and after.</p>
+            <p>Exposure, brightness, contrast, highlights, shadows, saturation, temperature and tint in the inspector, with undo, redo and before and after.</p>
           </div>
           <div class="card feature">
             <h3><span class="icon" aria-hidden="true">↺</span>Drafts</h3>
@@ -168,18 +174,9 @@
           </div>
           <div class="card feature">
             <h3><span class="icon" aria-hidden="true">?</span>Help built in</h3>
-            <p>Searchable help covers taking good panorama photos, every feature and what to do when photos don't match.</p>
+            <p>Searchable help in its own window from the Help menu, covering good panorama photos, every feature and what to do when photos don't match.</p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section id="edit">
-      <div class="wrap">
-        <p class="eyebrow">Edit</p>
-        <h2>Edit <span class="highlight">without losing anything.</span></h2>
-        <p class="lead">Adjustments sit beside the panorama rather than on top of it, so you see every change across the whole image.</p>
-        <div class="shot tablet" style="margin-top:32px"><img src="assets/screens/ipad-adjust.jpg" width="1600" height="1200" loading="lazy" alt="StitchUp on iPad in landscape: the panorama on the left, and the Adjust panel on the right with Exposure at +0.33 EV, Saturation +0.25 and Temperature +0.22."></div>
       </div>
     </section>
 
@@ -188,68 +185,82 @@
         <div>
           <p class="eyebrow">Export</p>
           <h2>Full resolution. <span class="highlight">Six formats.</span></h2>
-          <p class="lead">Exports are rebuilt from your original photos at full size, and every file is reopened and checked before it's handed over.</p>
+          <p class="lead">Exports are rebuilt from your original photos at full size, and every file is reopened and checked before the Save panel appears.</p>
           <ul class="formats" aria-label="Export formats">
             <li>JPEG</li><li>PNG</li><li>TIFF</li><li>JPEG 2000</li><li>GIF</li><li>BMP</li>
           </ul>
           <ul class="checks">
-            <li>Share a JPEG in one tap, or choose format, quality and size.</li>
+            <li>Save a JPEG with <kbd>⌘S</kbd>, or choose format, quality and size with <kbd>⇧⌘E</kbd>.</li>
             <li>The exact output size, in pixels and megapixels, before you export.</li>
             <li>Transparent or filled backgrounds when you keep the empty edges.</li>
+            <li>Location and camera details only if you choose to keep them.</li>
           </ul>
         </div>
-        <div class="shot phone"><img src="assets/screens/export.jpg" width="690" height="1499" loading="lazy" alt="Export Options: a list of formats with JPEG selected, and a Quality slider at 92%."></div>
-      </div>
-    </section>
-
-    <section id="duo">
-      <div class="wrap split">
-        <div>
-          <p class="eyebrow">iPhone Duo</p>
-          <h2>Made for <span class="highlight">iPhone Duo.</span></h2>
-          <p class="lead">StitchUp adapts to every pose, and keeps photos and controls off the fold.</p>
-          <ul class="checks">
-            <li>Fully open, the panorama and its controls sit side by side.</li>
-            <li>Half open, the panorama sits on the upright half and the sliders on the flat half.</li>
-          </ul>
-        </div>
-        <div class="duo-shots">
-          <div class="shot"><img src="assets/screens/duo-open.jpg" width="1400" height="985" loading="lazy" alt="StitchUp on iPhone Duo, fully open: the panorama on the left half and the Adjust sliders on the right half."></div>
-          <div class="shot"><img src="assets/screens/duo-half.jpg" width="700" height="995" loading="lazy" alt="StitchUp on iPhone Duo with a horizontal fold: the panorama in the top half and the Adjust sliders in the bottom half."></div>
-        </div>
+        <div class="mac-window"><img src="assets/screens/mac-export.jpg" width="1600" height="1000" loading="lazy" alt="The Export Options sheet on Mac, with formats, quality, output size and photo details."></div>
       </div>
     </section>
 
     <section id="photosift">
       <div class="wrap">
         <div class="card">
-          <p class="eyebrow">Works with PhotoSift</p>
+          <p class="eyebrow">Works with PhotoSift and Finder</p>
           <h2>From a folder of photos to a panorama.</h2>
-          <p class="lead">On Mac, PhotoSift finds the panorama sets among your photos. Choose Open in StitchUp and the set is stitched straight away. Finder's Open With and the Files share sheet work too.</p>
+          <p class="lead">PhotoSift finds the panorama sets among your photos. Choose Open in StitchUp and the set is stitched straight away. In Finder, select the photos and choose Open With › StitchUp. If a panorama is already in progress, StitchUp asks before replacing anything.</p>
         </div>
       </div>
     </section>
 
-    <section id="privacy">
-      <div class="wrap split reverse">
+    <section id="shortcuts">
+      <div class="wrap split">
         <div>
+          <p class="eyebrow">Keyboard</p>
+          <h2>Made for the <span class="highlight">keyboard.</span></h2>
+          <p class="lead">Every step has a shortcut, so a whole panorama can go from photos to file without the mouse.</p>
+        </div>
+        <table class="shortcuts">
+          <caption class="visually-hidden">StitchUp keyboard shortcuts</caption>
+          <tbody>
+            <tr><th scope="row"><kbd>⌘O</kbd></th><td>Choose files</td></tr>
+            <tr><th scope="row"><kbd>⌘↩</kbd></th><td>Stitch</td></tr>
+            <tr><th scope="row"><kbd>\</kbd></th><td>Before and after</td></tr>
+            <tr><th scope="row"><kbd>⌘=</kbd> <kbd>⌘−</kbd> <kbd>⌘0</kbd></th><td>Zoom in, out and to fit</td></tr>
+            <tr><th scope="row"><kbd>⌘Z</kbd> <kbd>⇧⌘Z</kbd></th><td>Undo and redo</td></tr>
+            <tr><th scope="row"><kbd>⌘S</kbd></th><td>Save JPEG</td></tr>
+            <tr><th scope="row"><kbd>⇧⌘E</kbd></th><td>Export Options</td></tr>
+            <tr><th scope="row"><kbd>esc</kbd></th><td>Cancel stitching or exporting</td></tr>
+            <tr><th scope="row"><kbd>⌘?</kbd></th><td>StitchUp Help</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="wrap">
+        <div class="card">
           <p class="eyebrow">Private by default</p>
           <h2>Your photos stay yours.</h2>
-          <p class="lead">No account, no network access and no analytics. Photos never leave your device, and StitchUp never changes your originals.</p>
-          <ul class="checks">
-            <li>Exports carry no location or camera details unless you choose to keep them.</li>
-            <li>Serial numbers and maker notes are never copied.</li>
-          </ul>
-          <p><a href="privacy.html">Read the privacy policy</a>.</p>
+          <p class="lead">No account, no network access and no analytics. StitchUp is sandboxed, reads only the photos you give it, and never changes your originals. Exports carry no location or camera details unless you choose to keep them. <a href="privacy.html">Read the privacy policy</a>.</p>
         </div>
-        <div class="shot phone"><img src="assets/screens/details.jpg" width="690" height="1499" loading="lazy" alt="Export Options scrolled to Size and Photo Details, with Keep Location and Keep Camera Details switched off."></div>
+      </div>
+    </section>
+
+    <section id="also">
+      <div class="wrap">
+        <p class="eyebrow">Also on iPhone and iPad</p>
+        <h2>The same StitchUp, everywhere.</h2>
+        <p class="lead">One free download covers iPhone, iPad and Mac. On iPhone Duo, the panorama and its controls sit either side of the fold.</p>
+        <div class="also-shots" style="margin-top:32px">
+          <div class="shot phone"><img src="assets/screens/result.jpg" width="690" height="1499" loading="lazy" alt="StitchUp on iPhone: the stitched panorama with the photo count and output size below it."></div>
+          <div class="shot tablet"><img src="assets/screens/ipad-adjust.jpg" width="1600" height="1200" loading="lazy" alt="StitchUp on iPad in landscape, with the panorama on the left and the Adjust sliders on the right."></div>
+          <div class="shot"><img src="assets/screens/duo-open.jpg" width="1400" height="985" loading="lazy" alt="StitchUp on iPhone Duo, fully open: the panorama on one half and the Adjust sliders on the other."></div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <p>© 2026 StitchUp. Free, with no ads and no in-app purchases. The photos on this page are generated illustrations, stitched by StitchUp. iPhone, iPad, iPhone Duo and Mac are trademarks of Apple Inc. StitchUp isn't affiliated with or endorsed by Apple.</p>
+      <p>© 2026 StitchUp. Free, with no ads and no in-app purchases. The photos on this page are generated illustrations, stitched by StitchUp. Mac, iPhone, iPad and iPhone Duo are trademarks of Apple Inc. StitchUp isn't affiliated with or endorsed by Apple.</p>
       <ul>
         <li><a href="support.html">Support</a></li>
         <li><a href="privacy.html">Privacy</a></li>

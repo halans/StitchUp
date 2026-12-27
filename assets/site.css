@@ -1,4 +1,4 @@
-/* StitchUp website. Dark, in the app icon's indigo and blue, like the App Store screenshots.
+/* StitchUp website, Mac first. Dark, in the app icon's indigo and blue, like the App Store screenshots.
    No web fonts, no JavaScript and no external requests: the system font stack renders SF on Apple devices. */
 
 :root {
@@ -113,6 +113,21 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
 .formats li { padding: 6px 14px; border-radius: 10px; border: 1px solid var(--stroke); background: var(--surface); font-weight: 600; font-size: .95rem; }
 .duo-shots { display: grid; grid-template-columns: 1.4fr .7fr; gap: 20px; align-items: center; }
 @media (max-width: 600px) { .duo-shots { grid-template-columns: 1fr; } }
+
+/* Mac window screenshots: the capture already includes the window's own corners. */
+.mac-window { border-radius: 14px; overflow: hidden; box-shadow: 0 30px 80px rgb(0 0 0 / .55), 0 0 0 1px var(--stroke); background: #000; }
+.hero-window { margin-top: 56px; }
+
+/* Keyboard shortcuts */
+table.shortcuts { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--stroke); border-radius: var(--radius); overflow: hidden; }
+.shortcuts th, .shortcuts td { padding: 12px 20px; text-align: left; border-top: 1px solid var(--stroke); }
+.shortcuts tr:first-child th, .shortcuts tr:first-child td { border-top: 0; }
+.shortcuts th { white-space: nowrap; font-weight: 600; width: 1%; }
+.shortcuts td { color: var(--secondary); }
+
+/* Also on iPhone and iPad */
+.also-shots { display: grid; grid-template-columns: .55fr 1.6fr 1.3fr; gap: 20px; align-items: center; }
+@media (max-width: 760px) { .also-shots { grid-template-columns: 1fr; } }
 
 /* Long-form pages (privacy, support). */
 .doc { max-width: 760px; padding-top: 64px; }
