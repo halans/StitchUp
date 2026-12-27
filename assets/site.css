@@ -1,0 +1,133 @@
+/* StitchUp website. Dark, in the app icon's indigo and blue, like the App Store screenshots.
+   No web fonts, no JavaScript and no external requests: the system font stack renders SF on Apple devices. */
+
+:root {
+  color-scheme: dark;
+  --bg: #15142e;
+  --bg-2: #1e4a5a;
+  --surface: #1d1c3d;
+  --stroke: rgb(255 255 255 / 0.10);
+  --accent: #89c3d7;
+  --accent-strong: #2e7289;
+  --on-accent: #0f0e24;
+  --aqua: #a6e0dd;
+  --primary: #ffffff;
+  --secondary: #b9c6d6;
+  --tertiary: #9aa8bc;
+  --radius: 24px;
+  --wrap: 1120px;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  color: var(--primary);
+  /* The icon's three bands as soft glows over indigo. */
+  background:
+    radial-gradient(ellipse 70% 50% at 0% 0%, rgb(66 62 125 / 0.55), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 100% 10%, rgb(137 195 215 / 0.16), transparent 70%),
+    radial-gradient(ellipse 80% 60% at 50% 110%, rgb(30 74 90 / 0.7), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+a { color: var(--accent); }
+a:focus-visible, .button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+img { max-width: 100%; height: auto; display: block; }
+.wrap { width: min(var(--wrap), 100% - 40px); margin-inline: auto; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Header */
+header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--bg) 80%, transparent); border-bottom: 1px solid var(--stroke); }
+.nav { display: flex; align-items: center; gap: 24px; min-height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--primary); text-decoration: none; font-weight: 700; font-size: 1.2rem; letter-spacing: -0.02em; }
+.brand img { border-radius: 8px; }
+.nav ul { display: flex; gap: 20px; list-style: none; margin: 0 0 0 auto; padding: 0; flex-wrap: wrap; }
+.nav ul a { color: var(--secondary); text-decoration: none; font-size: .95rem; }
+.nav ul a:hover, .nav ul a[aria-current] { color: var(--primary); }
+@media (max-width: 760px) { .nav ul li.optional { display: none; } }
+
+/* Sections */
+section { padding: 88px 0; }
+.eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 700; margin: 0 0 12px; }
+h1, h2, h3 { line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 16px; }
+h1 { font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 800; }
+h2 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; }
+h3 { font-size: 1.25rem; }
+.highlight { color: var(--accent); }
+.lead { font-size: clamp(1.1rem, 2vw, 1.35rem); color: var(--secondary); max-width: 46ch; }
+p { color: var(--secondary); }
+.center { text-align: center; }
+.center .lead { margin-inline: auto; }
+
+/* Hero */
+.hero { padding: 72px 0 40px; overflow-x: clip; }
+.app-icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 12px 40px rgb(0 0 0 / .45); margin: 0 auto 24px; }
+.cta { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: center; margin-top: 28px; }
+.badge { display: inline-flex; flex-direction: column; padding: 12px 20px; border-radius: 14px; border: 1px solid var(--stroke); background: var(--surface); color: var(--primary); font-weight: 600; line-height: 1.3; }
+.badge small { color: var(--secondary); font-weight: 500; }
+.facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; list-style: none; padding: 0; margin: 24px 0 0; }
+.facts li { padding: 6px 12px; border-radius: 999px; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); font-size: .9rem; font-weight: 600; }
+
+/* "Photos in, panorama out": the five frames fanned out, then the stitched result. */
+.stitch-demo { margin: 56px 0 0; display: grid; gap: 28px; justify-items: center; }
+.frames { display: flex; justify-content: center; list-style: none; padding: 0; margin: 0; }
+.frames li { width: clamp(62px, 15vw, 150px); margin-inline: clamp(-22px, -2.4vw, -10px); border: 3px solid #fff; border-radius: 6px; overflow: hidden; box-shadow: 0 14px 30px rgb(0 0 0 / .45); background: #000; }
+.frames li:nth-child(1) { transform: rotate(-7deg) translateY(10px); }
+.frames li:nth-child(2) { transform: rotate(-3deg); }
+.frames li:nth-child(3) { transform: rotate(1deg) translateY(-6px); z-index: 1; }
+.frames li:nth-child(4) { transform: rotate(4deg); }
+.frames li:nth-child(5) { transform: rotate(8deg) translateY(12px); }
+.arrow { color: var(--accent); font-size: 2rem; line-height: 1; }
+.panorama { width: 100%; border-radius: 14px; overflow: hidden; border: 1px solid var(--stroke); box-shadow: 0 30px 80px rgb(0 0 0 / .55); }
+.panorama + p { font-size: .95rem; color: var(--tertiary); margin: 0; }
+
+/* Cards and grids */
+.card { background: var(--surface); border: 1px solid var(--stroke); border-radius: var(--radius); padding: 28px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 900px) { .grid-3 { grid-template-columns: 1fr; } }
+.step-number { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 800; margin-bottom: 14px; }
+.feature h3 { display: flex; align-items: center; gap: 10px; }
+.feature .icon { color: var(--accent); font-size: 1.2rem; }
+
+/* Split sections with a screenshot. */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.split.reverse > :first-child { order: 2; }
+@media (max-width: 900px) { .split { grid-template-columns: 1fr; } .split.reverse > :first-child { order: 0; } }
+.shot { border-radius: 32px; overflow: hidden; border: 1px solid var(--stroke); box-shadow: 0 24px 60px rgb(0 0 0 / .5); background: #000; }
+.shot.phone { max-width: 320px; margin-inline: auto; border-radius: 40px; }
+.shot.tablet { border-radius: 22px; }
+.screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+@media (max-width: 760px) { .screens { grid-template-columns: 1fr; } }
+.screens figure { margin: 0; }
+.screens figcaption { color: var(--secondary); text-align: center; margin-top: 12px; font-size: .95rem; }
+ul.checks { list-style: none; padding: 0; margin: 20px 0 0; }
+ul.checks li { padding-left: 30px; position: relative; margin: 10px 0; color: var(--secondary); }
+ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
+.formats { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 20px 0 0; }
+.formats li { padding: 6px 14px; border-radius: 10px; border: 1px solid var(--stroke); background: var(--surface); font-weight: 600; font-size: .95rem; }
+.duo-shots { display: grid; grid-template-columns: 1.4fr .7fr; gap: 20px; align-items: center; }
+@media (max-width: 600px) { .duo-shots { grid-template-columns: 1fr; } }
+
+/* Long-form pages (privacy, support). */
+.doc { max-width: 760px; padding-top: 64px; }
+.doc h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); }
+.doc h2 { font-size: 1.5rem; margin-top: 40px; }
+.doc li { color: var(--secondary); margin: 6px 0; }
+.button { display: inline-block; padding: 12px 20px; border-radius: 999px; background: var(--accent); color: var(--on-accent); text-decoration: none; font-weight: 700; min-height: 44px; }
+details { background: var(--surface); border: 1px solid var(--stroke); border-radius: 16px; padding: 16px 20px; margin: 12px 0; }
+summary { cursor: pointer; font-weight: 600; color: var(--primary); }
+details p { margin: 12px 0 0; }
+kbd { font-family: inherit; padding: 1px 6px; border: 1px solid var(--stroke); border-radius: 6px; background: var(--surface); color: var(--primary); }
+
+/* Footer */
+footer { border-top: 1px solid var(--stroke); padding: 40px 0 56px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: flex-start; }
+footer p { margin: 0; max-width: 70ch; font-size: .9rem; color: var(--tertiary); }
+footer ul { display: flex; gap: 20px; list-style: none; padding: 0; margin: 0; }
+footer a { color: var(--secondary); }
